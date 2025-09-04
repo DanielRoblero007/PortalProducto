@@ -1,0 +1,402 @@
+﻿@{
+    ViewData["Title"] = "Portal de Contratación";
+}
+
+@section Styles {
+    <style>
+        .product-category h3 {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #dee2e6;
+            padding-bottom: 0.5rem;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .product-card {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+        }
+
+            .product-card:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+            }
+
+            .product-card.selected {
+                border-color: #007bff;
+                box-shadow: 0 0 10px rgba(0, 123, 255, 0.5);
+                transform: scale(1.02);
+            }
+
+            .product-card .card-header {
+                background-color: #f8f9fa;
+                padding: 1rem;
+                font-size: 1.25rem;
+                font-weight: bold;
+                border-bottom: 1px solid #ddd;
+            }
+
+            .product-card .card-body {
+                padding: 1rem;
+            }
+
+        #filtros-categoria .btn.active {
+            background-color: #007bff;
+            color: white;
+        }
+
+        .accordion-toggle {
+            background: none;
+            border: none;
+            padding: 0;
+            width: 100%;
+            text-align: left;
+            font-size: 1.25rem;
+            font-weight: 500;
+            color: #212529;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .accordion-toggle .arrow {
+            transition: transform 0.2s ease-in-out;
+        }
+
+        .accordion-toggle[aria-expanded="true"] .arrow {
+            transform: rotate(180deg);
+        }
+    </style>
+}
+
+<div class="container">
+    <h1 class="my-4">Portal de Contratación de Productos</h1>
+
+    <!-- Formulario de Validación de Cliente -->
+    <div id="formValidacion">
+        <h4>Valide su identidad para continuar</h4>
+        <div class="form-group">
+            <label for="correoElectronico">Correo Electrónico:</label>
+            <input type="email" class="form-control" id="correoElectronico" placeholder="Ingrese su correo">
+        </div>
+        <button id="btnValidarCorreo" class="btn btn-primary mt-3">Validar Cliente</button>
+    </div>
+
+    <!-- Mensajes de Alerta -->
+    <div id="mensaje" class="alert mt-3" style="display: none;">
+        <span id="mensaje-texto"></span>
+    </div>
+
+    <!-- Contenedor Principal (se muestra después de validar) -->
+    <div id="contenedorPrincipal" style="display: none;">
+
+        <!-- Productos Contratados -->
+        <div id="productosContratados" class="mt-3" style="display: none;">
+            <button class="accordion-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#collapseProductos" aria-expanded="false" aria-controls="collapseProductos">
+                Tus Productos Contratados
+                <span class="arrow">&#9660;</span> <!-- Flecha hacia abajo -->
+            </button>
+            <div class="collapse" id="collapseProductos">
+                <div id="listaProductosContratados" class="product-grid mt-3 mb-4">
+                    <!-- Se llena con JS -->
+                </div>
+            </div>
+            <hr />
+        </div>
+
+        <div id="formClienteNuevo" style="display: none;">
+            <h4>Datos del Nuevo Cliente</h4>
+            <div class="form-group">
+                <label for="nombreCompleto">Nombre Completo:</label>
+                <input type="text" class="form-control" id="nombreCompleto">
+            </div>
+            <div class="form-group mt-2">
+                <label for="telefono">Teléfono (Opcional):</label>
+                <input type="tel" class="form-control" id="telefono">
+            </div>
+            <div class="form-group mt-2">
+                <label for="direccion">Dirección (Opcional):</label>
+                <input type="text" class="form-control" id="direccion">
+            </div>
+        </div>
+
+        <!-- Filtros de Categoría -->
+        <div id="filtros-categoria" class="my-4 text-center">
+            <div class="btn-group" role="group">
+                <button type="button" class="btn btn-outline-primary active" data-filter="all">Todos</button>
+                <button type="button" class="btn btn-outline-primary" data-filter="Pack todo incluido">Todo Incluido</button>
+                <button type="button" class="btn btn-outline-primary" data-filter="Pack internet">Internet</button>
+                <button type="button" class="btn btn-outline-primary" data-filter="Pack mensajes y llamadas">Minutos y SMS</button>
+            </div>
+        </div>
+
+        <!-- Lista de Productos -->
+        <div id="seleccionProducto" class="mt-3">
+            <h4>Productos Disponibles</h4>
+            <div id="listaProductos">
+                <!-- Las tarjetas de productos se cargarán aquí -->
+            </div>
+        </div>
+
+        <button id="btnFormalizar" class="btn btn-success mt-4">Formalizar Solicitud</button>
+    </div>
+</div>
+
+<!-- Modal de Confirmación -->
+<div class="modal fade" id="confirmacionModal" tabindex="-1" role="dialog">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Confirmar Solicitud</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Estás a punto de contratar el siguiente producto:</p>
+                <div id="resumenProducto"></div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                <button type="button" id="btnConfirmarFinal" class="btn btn-primary">Confirmar</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        $(document).ready(function () {
+            let productoSeleccionado = null;
+            let clienteExistente = null;
+
+            $("#btnValidarCorreo").click(function () {
+                const correo = $("#correoElectronico").val();
+                if (!correo) {
+                    mostrarMensaje("Por favor, ingrese un correo electrónico.", "warning");
+                    return;
+                }
+
+                // 1. Validar el cliente
+                $.ajax({
+                    url: '/api/solicitud/validar-cliente',
+                    type: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify({ CorreoElectronico: correo }),
+                    success: function (validationResponse) {
+                        clienteExistente = validationResponse.cliente;
+                        $("#formValidacion").hide();
+                        $("#contenedorPrincipal").show();
+                        $("#mensaje").hide();
+
+                        if (clienteExistente) {
+                            mostrarMensaje(`Bienvenido de nuevo, ${clienteExistente.nombreCompleto}.`, "success");
+                            // Cliente existente: Cargar productos contratados y disponibles en paralelo
+                            cargarProductos(clienteExistente.codigoCliente);
+                        } else {
+                            $("#formClienteNuevo").show();
+                            mostrarMensaje("Cliente no encontrado. Por favor, complete sus datos.", "info");
+                            // Cliente nuevo: usar la lista de productos de la respuesta de validación
+                            mostrarProductos(validationResponse.productosDisponibles);
+                        }
+                    },
+                    error: function () {
+                        mostrarMensaje("Error al validar el cliente.", "danger");
+                    }
+                });
+            });
+
+            function cargarProductos(codigoCliente) {
+                const peticionProductosDisponibles = $.ajax({ url: '/api/productos' });
+                const peticionProductosContratados = codigoCliente 
+                    ? $.ajax({ url: `/api/clientes/${codigoCliente}/productos` })
+                    : $.Deferred().resolve([]).promise(); // Si no hay cliente, devuelve una promesa resuelta con un array vacío
+
+                $.when(peticionProductosDisponibles, peticionProductosContratados).done(function (disponiblesResponse, contratadosResponse) {
+                    const todosLosProductos = disponiblesResponse[0];
+                    const productosContratados = contratadosResponse[0];
+
+                    // Mostrar productos contratados
+                    if (productosContratados && productosContratados.length > 0) {
+                        const contratadosContainer = $("#listaProductosContratados");
+                        contratadosContainer.empty();
+                        productosContratados.forEach(p => {
+                            contratadosContainer.append(`<div class="product-card" style="cursor: default;">
+                                <div class="card-header">${p.nombre}</div>
+                                <div class="card-body">
+                                    <p class="description">${p.descripcion}</p>
+                                    <p class="duration">${p.duracion}</p>
+                                </div>
+                            </div>`);
+                        });
+                        $("#productosContratados").show();
+                    }
+
+                    // Calcular y mostrar productos disponibles
+                    const nombresContratados = new Set(productosContratados.map(p => p.nombre));
+                    const productosDisponibles = todosLosProductos.filter(p => !nombresContratados.has(p.nombre));
+                    
+                    mostrarProductos(productosDisponibles);
+                }).fail(function() {
+                    mostrarMensaje("Error al cargar los productos.", "danger");
+                });
+            }
+
+            function mostrarProductos(productos) {
+                const container = $("#listaProductos");
+                container.empty();
+
+                if (productos.length === 0) {
+                    container.html('<p>No hay productos disponibles para contratar.</p>');
+                    return;
+                }
+
+                const productosPorCategoria = productos.reduce((acc, p) => {
+                    if (!acc[p.categoria]) acc[p.categoria] = [];
+                    acc[p.categoria].push(p);
+                    return acc;
+                }, {});
+
+                for (const categoria in productosPorCategoria) {
+                    let categoryHtml = `
+                        <div class="product-category" data-category-name="${categoria}">
+                            <h3>${categoria}</h3>
+                            <div class="product-grid">
+                    `;
+
+                    productosPorCategoria[categoria].forEach(p => {
+                        categoryHtml += `
+                            <div class="product-card"
+                                 data-product-id="${p.id}"
+                                 data-product-name="${p.nombre}"
+                                 data-product-duration="${p.duracion}">
+                                <div class="card-header">${p.nombre}</div>
+                                <div class="card-body">
+                                    <p class="description">${p.descripcion}</p>
+                                    <p class="duration">${p.duracion}</p>
+                                </div>
+                            </div>
+                        `;
+                    });
+
+                    categoryHtml += `</div></div>`;
+                    container.append(categoryHtml);
+                }
+
+                $('.product-card').click(function() {
+                    // Evitar que las tarjetas de productos ya contratados sean seleccionables
+                    if ($(this).closest('#listaProductosContratados').length) {
+                        return;
+                    }
+
+                    $('.product-card').removeClass('selected');
+                    $(this).addClass('selected');
+
+                    productoSeleccionado = {
+                        id: $(this).data('product-id'),
+                        nombre: $(this).data('product-name'),
+                        duracion: $(this).data('product-duration'),
+                        descripcion: $(this).find('.description').text() // Capturar la descripción
+                    };
+                });
+
+                $('#filtros-categoria .btn').click(function() {
+                    $('#filtros-categoria .btn').removeClass('active');
+                    $(this).addClass('active');
+                    const filtro = $(this).data('filter');
+                    if (filtro === 'all') {
+                        $('.product-category').fadeIn('fast');
+                    } else {
+                        $('.product-category').hide();
+                        $(`.product-category[data-category-name="${filtro}"]`).fadeIn('fast');
+                    }
+                });
+            }
+
+            $("#btnFormalizar").click(function () {
+                if (!productoSeleccionado) {
+                    mostrarMensaje("Por favor, seleccione un producto.", "danger");
+                    return;
+                }
+                if (!clienteExistente && !$("#nombreCompleto").val()) {
+                    mostrarMensaje("El nombre completo es obligatorio.", "danger");
+                    return;
+                }
+
+                $("#resumenProducto").html(`
+                    <strong>Producto:</strong> ${productoSeleccionado.nombre}<br>
+                    <strong>Duración:</strong> ${productoSeleccionado.duracion}
+                `);
+                $('#confirmacionModal').modal('show');
+            });
+
+            $("#btnConfirmarFinal").click(function () {
+                const request = {
+                    ProductoId: productoSeleccionado.id,
+                    CorreoElectronico: $("#correoElectronico").val(),
+                    CodigoCliente: clienteExistente ? clienteExistente.codigoCliente : null
+                };
+
+                if (!clienteExistente) {
+                    request.NombreCompleto = $("#nombreCompleto").val();
+                    request.Telefono = $("#telefono").val();
+                    request.Direccion = $("#direccion").val();
+                }
+
+                $.ajax({
+                    url: '/api/solicitud/formalizar',
+                    type: 'POST',
+                    contentType: 'application/json',
+                    data: JSON.stringify(request),
+                    success: function (response) {
+                        $('#confirmacionModal').modal('hide');
+                        mostrarMensaje("¡Solicitud formalizada con éxito!", "success");
+
+                        // Actualizar dinámicamente la interfaz
+                        // 1. Añadir a la lista de contratados
+                        const contratadosContainer = $("#listaProductosContratados");
+                        if ($("#productosContratados").is(":hidden")) {
+                            $("#productosContratados").show();
+                        }
+                        contratadosContainer.append(`<div class="product-card" style="cursor: default;">
+                            <div class="card-header">${productoSeleccionado.nombre}</div>
+                            <div class="card-body">
+                                <p class="description">${productoSeleccionado.descripcion}</p>
+                                <p class="duration">${productoSeleccionado.duracion}</p>
+                            </div>
+                        </div>`);
+
+                        // Abrir el acordeón para mostrar el nuevo producto
+                        $('#collapseProductos').collapse('show');
+
+                        // 2. Eliminar de la lista de disponibles
+                        $(`.product-card[data-product-id='${productoSeleccionado.id}']`).remove();
+
+                        // 3. Resetear selección
+                        productoSeleccionado = null;
+                        $("#btnFormalizar").prop('disabled', true);
+                    },
+
+                    error: function () {
+                        $('#confirmacionModal').modal('hide');
+                        mostrarMensaje("Error al formalizar la solicitud.", "danger");
+                    }
+                });
+            });
+
+            function mostrarMensaje(mensaje, tipo) {
+                const alertClass = tipo === 'success' ? 'alert-success' : (tipo === 'info' ? 'alert-info' : 'alert-danger');
+                $("#mensaje-texto").text(mensaje);
+                $("#mensaje").removeClass('alert-success alert-danger alert-info').addClass(alertClass).fadeIn();
+            }
+        });
+    </script>
+}

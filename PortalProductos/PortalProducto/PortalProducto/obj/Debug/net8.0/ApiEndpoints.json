@@ -1,0 +1,60 @@
+[
+  {
+    "ContainingType": "PortalProducto.Controllers.ClientesController",
+    "Method": "GetProductosContratados",
+    "RelativePath": "api/Clientes/{codigoCliente}/productos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "codigoCliente",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PortalProducto.Controllers.ProductosController",
+    "Method": "GetProductos",
+    "RelativePath": "api/Productos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PortalProducto.Controllers.SolicitudController",
+    "Method": "FormalizarSolicitud",
+    "RelativePath": "api/Solicitud/formalizar",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PortalProducto.DTO.FormalizacionRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "PortalProducto.Controllers.SolicitudController",
+    "Method": "ValidarCliente",
+    "RelativePath": "api/Solicitud/validar-cliente",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "PortalProducto.DTO.ValidacionClienteRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
