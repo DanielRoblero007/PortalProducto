@@ -1,0 +1,9 @@
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.csproj.AssemblyReference.cache
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.AssemblyInfoInputs.cache
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.AssemblyInfo.cs
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.csproj.CoreCompileInputs.cache
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\Apis\Apis\Apis\obj\Debug\net8.0\Apis.sourcelink.json
