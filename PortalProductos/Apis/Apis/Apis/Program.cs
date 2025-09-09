@@ -1,6 +1,11 @@
+using Apis.Data;
+using Apis.DAL;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddSingleton<DbConnection>();
+builder.Services.AddScoped<ProductoDAL>();
 
 builder.Services.AddControllers();
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle

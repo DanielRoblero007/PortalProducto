@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\portalproducto\\portalproducto\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|solutionrelative:portalproducto\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\portalproducto\\portalproducto\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|solutionrelative:portalproducto\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -29,10 +33,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\portalproducto\\portalproducto\\dto\\formalizacionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|solutionrelative:portalproducto\\dto\\formalizacionrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\portalproducto\\portalproducto\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|solutionrelative:portalproducto\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{2DAE2BB9-01C2-4F60-88AE-B697A3D5D6D3}|PortalProducto\\PortalProducto.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\portalproducto\\portalproducto\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -66,50 +66,11 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "SolicitudController.cs",
-              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Controllers\\SolicitudController.cs",
-              "RelativeDocumentMoniker": "PortalProducto\\Controllers\\SolicitudController.cs",
-              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Controllers\\SolicitudController.cs",
-              "RelativeToolTip": "PortalProducto\\Controllers\\SolicitudController.cs",
-              "ViewState": "AgIAAGAAAAAAAAAAAAAYwIsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:54:04.87Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "ProductoDAL.cs",
-              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DAL\\ProductoDAL.cs",
-              "RelativeDocumentMoniker": "PortalProducto\\DAL\\ProductoDAL.cs",
-              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DAL\\ProductoDAL.cs",
-              "RelativeToolTip": "PortalProducto\\DAL\\ProductoDAL.cs",
-              "ViewState": "AgIAAO8AAAAAAAAAAAAQwBkBAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:54:11.852Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ProductoDetallado.cs",
-              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ProductoDetallado.cs",
-              "RelativeDocumentMoniker": "PortalProducto\\DTO\\ProductoDetallado.cs",
-              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ProductoDetallado.cs",
-              "RelativeToolTip": "PortalProducto\\DTO\\ProductoDetallado.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T17:42:04.39Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
               "Title": "FormalizacionRequest.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\FormalizacionRequest.cs",
               "RelativeDocumentMoniker": "PortalProducto\\DTO\\FormalizacionRequest.cs",
@@ -117,12 +78,11 @@
               "RelativeToolTip": "PortalProducto\\DTO\\FormalizacionRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:38:27.38Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T17:38:27.38Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Bitacora.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Models\\Bitacora.cs",
               "RelativeDocumentMoniker": "PortalProducto\\Models\\Bitacora.cs",
@@ -130,12 +90,11 @@
               "RelativeToolTip": "PortalProducto\\Models\\Bitacora.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:31:10.207Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T17:31:10.207Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ValidacionClienteRequest.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ValidacionClienteRequest.cs",
               "RelativeDocumentMoniker": "PortalProducto\\DTO\\ValidacionClienteRequest.cs",
@@ -143,12 +102,11 @@
               "RelativeToolTip": "PortalProducto\\DTO\\ValidacionClienteRequest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:37:21.657Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T17:37:21.657Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "ValidacionClienteResponse.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ValidacionClienteResponse.cs",
               "RelativeDocumentMoniker": "PortalProducto\\DTO\\ValidacionClienteResponse.cs",
@@ -156,12 +114,11 @@
               "RelativeToolTip": "PortalProducto\\DTO\\ValidacionClienteResponse.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:37:58Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T17:37:58Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Cliente.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Models\\Cliente.cs",
               "RelativeDocumentMoniker": "PortalProducto\\Models\\Cliente.cs",
@@ -169,12 +126,11 @@
               "RelativeToolTip": "PortalProducto\\Models\\Cliente.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-01T17:30:19.741Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-01T17:30:19.741Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Producto.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Models\\Producto.cs",
               "RelativeDocumentMoniker": "PortalProducto\\Models\\Producto.cs",
@@ -187,6 +143,43 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductoDAL.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DAL\\ProductoDAL.cs",
+              "RelativeDocumentMoniker": "PortalProducto\\DAL\\ProductoDAL.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DAL\\ProductoDAL.cs",
+              "RelativeToolTip": "PortalProducto\\DAL\\ProductoDAL.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAcwGcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:54:11.852Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductoDetallado.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ProductoDetallado.cs",
+              "RelativeDocumentMoniker": "PortalProducto\\DTO\\ProductoDetallado.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\DTO\\ProductoDetallado.cs",
+              "RelativeToolTip": "PortalProducto\\DTO\\ProductoDetallado.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:42:04.39Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SolicitudController.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Controllers\\SolicitudController.cs",
+              "RelativeDocumentMoniker": "PortalProducto\\Controllers\\SolicitudController.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Controllers\\SolicitudController.cs",
+              "RelativeToolTip": "PortalProducto\\Controllers\\SolicitudController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAYwIsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T17:54:04.87Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 9,
               "Title": "ProductosController.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\PortalProducto\\PortalProducto\\Controllers\\ProductosController.cs",
@@ -195,8 +188,7 @@
               "RelativeToolTip": "PortalProducto\\Controllers\\ProductosController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T17:49:13.08Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-04T17:49:13.08Z"
             },
             {
               "$type": "Document",
@@ -208,8 +200,7 @@
               "RelativeToolTip": "PortalProducto\\Controllers\\ClientesController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-04T17:58:01.159Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-09-04T17:58:01.159Z"
             },
             {
               "$type": "Document",
