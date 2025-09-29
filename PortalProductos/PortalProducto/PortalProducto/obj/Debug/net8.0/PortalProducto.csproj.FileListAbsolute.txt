@@ -78,3 +78,6 @@ C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Av
 C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\obj\Debug\net8.0\PortalProducto.pdb
 C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\obj\Debug\net8.0\PortalProducto.genruntimeconfig.cache
 C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\obj\Debug\net8.0\ref\PortalProducto.dll
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\obj\Debug\net8.0\PortalProducto.sourcelink.json
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\bin\Debug\net8.0\OpenAPIs\swagger.json
+C:\Users\danie\Documents\Proyectos individuales o practicas\Asignacion Carlos Avalos\PortalProductos\PortalProducto\PortalProducto\bin\Debug\net8.0\Newtonsoft.Json.dll

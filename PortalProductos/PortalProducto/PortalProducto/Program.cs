@@ -1,11 +1,11 @@
-using PortalProducto.DAL;
+//using PortalProducto.DAL;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
 // Registrar el DAL para inyección de dependencias
-builder.Services.AddScoped<ProductoDAL>();
+//builder.Services.AddScoped<ProductoDAL>();
 
 var app = builder.Build();
 

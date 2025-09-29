@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PortalProducto")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6c898c2cb002faa1fcb14a4d84faa1d7042e2c17")]
 [assembly: System.Reflection.AssemblyProductAttribute("PortalProducto")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PortalProducto")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
