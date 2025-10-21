@@ -187,7 +187,7 @@
 
                 // 1. Validar el cliente
                 $.ajax({
-                    url: '/api/solicitud/validar-cliente',
+                    url: 'https://localhost:7291/api/Solicitud/validar-cliente',
                     type: 'POST',
                     contentType: 'application/json',
                     data: JSON.stringify({ CorreoElectronico: correo }),
@@ -215,9 +215,9 @@
             });
 
             function cargarProductos(codigoCliente) {
-                const peticionProductosDisponibles = $.ajax({ url: '/api/productos' });
-                const peticionProductosContratados = codigoCliente 
-                    ? $.ajax({ url: `/api/clientes/${codigoCliente}/productos` })
+                const peticionProductosDisponibles = $.ajax({ url: 'https://localhost:7291/api/Productos' });
+                const peticionProductosContratados = codigoCliente
+                    ? $.ajax({ url: `https://localhost:7291/api/Clientes/${codigoCliente}/productos` })
                     : $.Deferred().resolve([]).promise(); // Si no hay cliente, devuelve una promesa resuelta con un array vacío
 
                 $.when(peticionProductosDisponibles, peticionProductosContratados).done(function (disponiblesResponse, contratadosResponse) {
@@ -352,7 +352,7 @@
                 }
 
                 $.ajax({
-                    url: '/api/solicitud/formalizar',
+                    url: 'https://localhost:7291/api/Solicitud/formalizar',
                     type: 'POST',
                     contentType: 'application/json',
                     data: JSON.stringify(request),

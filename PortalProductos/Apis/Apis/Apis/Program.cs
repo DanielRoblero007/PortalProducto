@@ -8,6 +8,18 @@ builder.Services.AddSingleton<DbConnection>();
 builder.Services.AddScoped<ProductoDAL>();
 
 builder.Services.AddControllers();
+
+// Configurar CORS para permitir llamadas desde el frontend
+builder.Services.AddCors(options =>
+{
+    options.AddPolicy("AllowFrontend", policy =>
+    {
+        policy.WithOrigins("https://localhost:7132")
+              .AllowAnyMethod()
+              .AllowAnyHeader();
+    });
+});
+
 // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
@@ -22,6 +34,9 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
+
+// Habilitar CORS - IMPORTANTE: debe ir antes de UseAuthorization
+app.UseCors("AllowFrontend");
 
 app.UseAuthorization();
 

@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\controllers\\productoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\models\\producto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\data\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\data\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\dal\\productodal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\controllers\\solicitudcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|c:\\users\\danie\\documents\\proyectos individuales o practicas\\asignacion carlos avalos\\portalproductos\\apis\\apis\\apis\\data\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{416520CD-BFB7-4531-9002-08C63B0343C1}|Apis\\Apis.csproj|solutionrelative:apis\\data\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,6 +43,58 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Program.cs",
+              "RelativeDocumentMoniker": "Apis\\Program.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Program.cs",
+              "RelativeToolTip": "Apis\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACwAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T16:28:02.655Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SolicitudController.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\SolicitudController.cs",
+              "RelativeDocumentMoniker": "Apis\\Controllers\\SolicitudController.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\SolicitudController.cs",
+              "RelativeToolTip": "Apis\\Controllers\\SolicitudController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-21T14:56:01.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "Apis\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "Apis\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:56:37.953Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductosController.cs",
+              "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\ProductosController.cs",
+              "RelativeDocumentMoniker": "Apis\\Controllers\\ProductosController.cs",
+              "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Controllers\\ProductosController.cs",
+              "RelativeToolTip": "Apis\\Controllers\\ProductosController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T16:56:37.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Producto.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Models\\Producto.cs",
               "RelativeDocumentMoniker": "Apis\\Models\\Producto.cs",
@@ -39,19 +107,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "ProductoDAL.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\DAL\\ProductoDAL.cs",
               "RelativeDocumentMoniker": "Apis\\DAL\\ProductoDAL.cs",
               "ToolTip": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\DAL\\ProductoDAL.cs",
               "RelativeToolTip": "Apis\\DAL\\ProductoDAL.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwAAAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-09T19:02:05.419Z"
+              "WhenOpened": "2025-09-09T19:02:05.419Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "DbConnection.cs",
               "DocumentMoniker": "C:\\Users\\danie\\Documents\\Proyectos individuales o practicas\\Asignacion Carlos Avalos\\PortalProductos\\Apis\\Apis\\Apis\\Data\\DbConnection.cs",
               "RelativeDocumentMoniker": "Apis\\Data\\DbConnection.cs",
